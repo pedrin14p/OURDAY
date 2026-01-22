@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OUR DAY 25</title>
+<link rel="shortcut icon" href="logoremovebg.png" type="image/x-icon">
+
+<style>
+:root {
+  --bg: #0b0b10;
+  --pink: #044dbb;
+  --purple: #43419b;
+  --white: #f5f5f5;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at top, #1a1a2e, #000);
+  color: var(--white);
+  overflow-x: hidden;
+}
+
+section {
+  padding: 80px 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+h1, h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-size: 3rem;
+  color: var(--pink);
+}
+
+h2 {
+  font-size: 2rem;
+  color: var(--purple);
+}
+
+p {
+  text-align: center;
+  max-width: 800px;
+  margin: 20px auto;
+  line-height: 1.6;
+}
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero span {
+  font-size: 1.2rem;
+  opacity: 0.8;
+}
+
+.heart {
+  width: 120px;
+  height: 120px;
+  background: var(--pink);
+  position: relative;
+  transform: rotate(-45deg);
+  margin: 40px 0;
+  animation: pulse 1.5s infinite;
+}
+
+.heart::before,
+.heart::after {
+  content: "";
+  width: 120px;
+  height: 120px;
+  background: var(--pink);
+  border-radius: 50%;
+  position: absolute;
+}
+
+.heart::before {
+  top: -60px;
+  left: 0;
+}
+
+.heart::after {
+  left: 60px;
+  top: 0;
+}
+
+@keyframes pulse {
+  0% { transform: rotate(-45deg) scale(1); }
+  50% { transform: rotate(-45deg) scale(1.1); }
+  100% { transform: rotate(-45deg) scale(1); }
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 16px;
+  transition: transform 0.4s;
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+}
+
+.video-area {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+video {
+  width: 100%;
+  border-radius: 16px;
+}
+
+.characters {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 30px;
+  text-align: center;
+}
+
+.characters img {
+  width: 100%;
+  max-width: 200px;
+  margin: auto;
+  filter: drop-shadow(0 0 15px rgba(255,255,255,0.2));
+}
+
+.music {
+  background: linear-gradient(135deg, #1f1f3a, #09090f);
+  border-radius: 20px;
+  padding: 40px 20px;
+}
+
+.music p {
+  font-style: italic;
+  opacity: 0.9;
+}
+
+footer {
+  padding: 40px 20px;
+  text-align: center;
+  font-size: 0.9rem;
+  opacity: 0.6;
+}
+
+.fade {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: 0.8s;
+}
+
+.fade.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+  <h1> <strong>O NOSSO DIA 25.</strong></h1>
+  <span>25 de janeiro. 1 ano de nós.</span>
+  <div class="heart"></div>
+  <p>
+    Um ano de amor real.  
+    Um ano de parceria.  
+    Um ano do melhor “nós”.
+  </p>
+</section>
+
+<section class="fade">
+  <h2>Nossas memórias</h2>
+  <div class="gallery">
+    <img src="foto1.jpg" alt="Foto 1 ">
+    <img src="foto2.jpg" alt="Foto 2">
+    <img src="foto3.jpg" alt="Foto 3">
+    <img src="foto4.jpg" alt="Foto 4">
+  </div>  
+</section>
+
+<section class="fade">
+  <h2>Nossos vídeos</h2>
+  <div class="video-area">
+    <video src="video1.mp4" controls></video>
+    <video src="video2.mp4" controls></video>
+  </div>
+</section>
+
+<section class="fade">
+  <h2>Quem somos em outro universo?</h2>
+  <div class="characters">
+    <div>
+      <img src="furia da noite.jpg">
+      <p>Night Fury e Light Fury.</p>
+    </div>
+    <div>
+      <img src="rapunzel.jpeg">
+      <p>Rapunzel e Eugene Fitzherbert.</p>
+    </div>
+    <div>
+      <img src="mcqueen.jpg">
+      <p>McQueen e Sally.</p>
+    </div>
+    <div>
+      <img src="avatar.jpg">
+      <p>Toruk Makto e Neytiri.</p>
+    </div>
+  </div>
+</section>
+
+<section class="music fade">
+  <h2>Músicas:</h2>
+  <p>
+    “Mas talvez, você não entenda
+Essa coisa de fazer o mundo acreditar
+Que o meu amor
+Não será passageiro
+Te amarei de janeiro a janeiro
+Até o mundo acabar
+Até o mundo acabar
+Até o mundo acabar
+Até o mundo acabar”
+  </p>
+  <p>
+    “And I don't want the world to see me
+'Cause I don't think that they'd understand
+When everything's made to be broken
+I just want you to know who I am”
+  </p>
+</section>
+
+<footer>
+  Feito para o meu amor com amor. Só para você.
+</footer>
+
+<script>
+const elements = document.querySelectorAll('.fade');
+
+function reveal() {
+  const trigger = window.innerHeight * 0.85;
+  elements.forEach(el => {
+    const top = el.getBoundingClientRect().top;
+    if (top < trigger) {
+      el.classList.add('show');
+    }
+  });
+}
+
+window.addEventListener('scroll', reveal);
+reveal();
+</script>
+<div style="text-align: center;">
+  <a href="https://drive.google.com/file/d/1c8uU6OyPAIqQUkb3jzp8gFu6Bf9ltLKf/view?usp=sharing">CLIQUE AQUI AGORA</a>
+</div>
+</body>
+</html>
